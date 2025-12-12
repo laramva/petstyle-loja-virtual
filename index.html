@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style - Loja Pet com Estilo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "system-ui", "sans-serif"],
+              cute: ["Quicksand", "system-ui", "sans-serif"],
+            },
+            colors: {
+              bg1: "#E3DAFF",
+              bg2: "#E7F3FF",
+              bg3: "#F8F6FF",
+
+              surface: "#FFFFFF",
+              surfaceSoft: "#F3EEFF",
+              borderSoft: "#E0D7FF",
+
+              peachsoft: "#FFB7DC",
+              violetsmooth: "#C79BFF",
+              aquasoft: "#7EE8D9",
+
+              neonmagenta: "#FF6FD6",
+              neonaqua: "#40FFE6",
+              lilacbeam: "#A991FF",
+
+              ink: "#1E1635",
+              mist: "#74789D",
+            },
+            boxShadow: {
+              soft3d: "0 18px 50px -12px rgba(15, 23, 42, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-gradient-to-b from-bg1 via-bg2 to-bg3 text-ink">
+    <div
+      class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-6 sm:py-10 lg:py-12 space-y-14 sm:space-y-16 lg:space-y-20"
+    >
+      <!-- HEADER -->
+      <header class="relative">
+        <div
+          class="absolute -inset-x-10 -top-10 h-28 bg-gradient-to-r from-peachsoft/50 via-neonmagenta/40 to-neonaqua/45 blur-3xl opacity-70"
+        ></div>
+
+        <div
+          class="relative flex items-center justify-between gap-4 rounded-[32px] bg-white/85 px-4 py-3 sm:px-6 sm:py-4 shadow-soft3d border border-borderSoft backdrop-blur-xl"
+        >
+          <div class="flex items-center gap-3">
+            <!-- LOGO CIRCULAR -->
+            <div
+              class="h-11 w-11 rounded-full bg-gradient-to-tr from-peachsoft via-neonmagenta to-neonaqua p-[3px] shadow-soft3d"
+            >
+              <div
+                class="h-full w-full rounded-full overflow-hidden bg-surfaceSoft flex items-center justify-center"
+              >
+                <img
+                  src="./assets/doggo-neutral.png"
+                  class="h-full w-full object-cover"
+                  alt="Logo Pet&Style"
+                />
+              </div>
+            </div>
+
+            <div>
+              <h1 class="text-lg sm:text-xl font-semibold tracking-tight">
+                Pet&Style
+              </h1>
+              <p class="text-[11px] text-mist">
+                Produtos para pets com conforto e design.
+              </p>
+            </div>
+          </div>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm text-mist">
+            <a href="#hero" class="hover:text-neonmagenta">Início</a>
+            <a href="#produtos" class="hover:text-neonmagenta">Produtos</a>
+            <a href="#depoimentos" class="hover:text-neonmagenta">Depoimentos</a>
+            <a href="#contato" class="hover:text-neonmagenta">Contato</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a
+              href="#produtos"
+              class="hidden sm:inline-flex rounded-full bg-gradient-to-r from-neonmagenta via-lilacbeam to-neonaqua px-4 py-2 text-sm font-semibold text-white shadow-soft3d hover:scale-[1.03]"
+            >
+              Ver linha completa
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section id="hero" class="relative">
+        <div
+          class="absolute -inset-10 bg-gradient-to-tr from-peachsoft/45 via-neonmagenta/35 to-neonaqua/40 blur-[55px] opacity-70"
+        ></div>
+
+        <div
+          class="relative rounded-[40px] bg-white/90 border border-borderSoft shadow-soft3d backdrop-blur-xl px-6 py-10 lg:px-12 lg:py-14"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-12">
+            <!-- Texto -->
+            <div class="space-y-6">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-surfaceSoft px-3 py-1 text-[11px] uppercase tracking-widest text-neonmagenta"
+              >
+                <span class="h-1.5 w-1.5 rounded-full bg-neonaqua"></span>
+                coleção 2025 · conforto & design
+              </span>
+
+              <h2 class="text-4xl lg:text-5xl font-semibold leading-tight">
+                Tudo para o seu pet
+                <span
+                  class="bg-gradient-to-r from-neonmagenta via-lilacbeam to-neonaqua bg-clip-text text-transparent"
+                  >viver melhor</span
+                >.
+              </h2>
+
+              <p class="text-base text-mist max-w-xl">
+                Produtos pensados para unir praticidade, conforto e estilo —
+                feitos para deixar a rotina do seu pet ainda mais especial.
+              </p>
+
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="#produtos"
+                  class="rounded-full bg-gradient-to-r from-neonmagenta via-lilacbeam to-neonaqua px-6 py-2.5 text-sm font-semibold text-white shadow-soft3d hover:scale-[1.03]"
+                >
+                  Ver produtos
+                </a>
+                <a
+                  href="#contato"
+                  class="text-sm text-mist hover:text-neonmagenta underline-offset-4 hover:underline"
+                  >Falar com o atendimento</a
+                >
+              </div>
+
+              <div class="flex flex-wrap gap-4 text-[11px] sm:text-xs text-mist">
+                <div class="flex items-center gap-2">
+                  <span
+                    class="h-7 w-7 flex items-center justify-center rounded-2xl bg-surfaceSoft shadow-soft3d"
+                    >4.9</span
+                  >
+                  <span>Avaliação média dos clientes</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span
+                    class="h-7 w-7 flex items-center justify-center rounded-2xl bg-surfaceSoft shadow-soft3d"
+                    >48h</span
+                  >
+                  <span>Envio rápido para capitais</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- DOGGO HERO -->
+            <div class="relative flex justify-center">
+              <div
+                class="absolute -inset-10 bg-gradient-to-tr from-peachsoft/40 via-neonmagenta/40 to-neonaqua/40 blur-[65px] opacity-80"
+              ></div>
+
+              <div
+                class="relative rounded-[34px] bg-gradient-to-b from-surfaceSoft to-surface border border-borderSoft shadow-soft3d p-4 max-w-md w-full"
+              >
+                <div class="flex justify-center">
+                  <img
+                    src="./assets/doggo-neutral.png"
+                    class="h-[24rem] scale-105 object-contain"
+                    alt="Mascote Pet&Style"
+                  />
+                </div>
+
+                <div class="space-y-3 mt-4">
+                  <h3 class="text-sm font-semibold">
+                    Feito com carinho para quem faz parte da família
+                  </h3>
+
+                  <p class="text-xs text-mist">
+                    Cada produto da Pet&Style nasce de um objetivo simples:
+                    criar itens que deixem a vida do seu pet mais feliz. Da
+                    escolha dos materiais ao acabamento, tudo é pensado para
+                    unir conforto, segurança e estilo no mesmo lugar.
+                  </p>
+
+                  <div class="flex flex-wrap items-center gap-2 text-xs mt-1">
+                    <span
+                      class="font-cute font-semibold text-ink bg-peachsoft/90 rounded-full px-3 py-1"
+                    >
+                      Conforto que acolhe
+                    </span>
+                    <span
+                      class="rounded-full bg-surfaceSoft px-3 py-1 text-[11px] text-ink font-cute border border-neonaqua/40"
+                    >
+                      Pensado para pets felizes
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- FIM DOGGO -->
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUTOS -->
+      <section id="produtos" class="space-y-8">
+        <h2 class="text-3xl font-semibold">Destaques para o dia a dia</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+          <!-- CARD 1 – CAMINHA CLOUD -->
+          <article
+            class="relative flex flex-col h-full rounded-[32px] bg-white/90 border border-borderSoft p-5 shadow-soft3d backdrop-blur-xl"
+          >
+            <img
+              src="./assets/cloud.png"
+              class="h-40 w-full object-cover rounded-[24px]"
+              alt="Caminha Cloud Dream azul clara com pet dormindo"
+            />
+
+            <h3 class="mt-3 font-semibold text-base">Caminha Cloud Dream</h3>
+            <p class="text-xs text-mist mt-1">
+              Super macia, lavável e com toque gentil — perfeita para descanso
+              profundo.
+            </p>
+
+            <!-- ÁREA FIXA NO FUNDO DO CARD -->
+            <div class="mt-auto pt-4 space-y-2">
+              <span
+                class="inline-flex h-9 items-center px-4 rounded-full bg-peachsoft font-cute font-semibold text-[13px]"
+              >
+                R$ 199,90
+              </span>
+
+              <button
+                class="w-full h-10 flex items-center justify-center rounded-full border border-neonaqua/40 bg-surfaceSoft hover:bg-white transition text-[13px] font-medium"
+              >
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 2 – PEITORAL -->
+          <article
+            class="relative flex flex-col h-full rounded-[32px] bg-white/90 border border-borderSoft p-5 shadow-soft3d backdrop-blur-xl"
+          >
+            <img
+              src="./assets/peitoral.png"
+              class="h-40 w-full object-cover rounded-[24px]"
+              alt="Peitoral colorido neon para cães"
+            />
+
+            <h3 class="mt-3 font-semibold text-base">Peitoral Neon Flex</h3>
+            <p class="text-xs text-mist mt-1">
+              Ajustável, leve e seguro para passeios mais tranquilos, de dia ou
+              à noite.
+            </p>
+
+            <!-- ÁREA FIXA NO FUNDO DO CARD -->
+            <div class="mt-auto pt-4 space-y-2">
+              <span
+                class="inline-flex h-9 items-center px-4 rounded-full bg-peachsoft font-cute font-semibold text-[13px]"
+              >
+                R$ 149,90
+              </span>
+
+              <button
+                class="w-full h-10 flex items-center justify-center rounded-full border border-neonaqua/40 bg-surfaceSoft hover:bg-white transition text-[13px] font-medium"
+              >
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 3 – BRINQUEDOS -->
+          <article
+            class="relative flex flex-col h-full rounded-[32px] bg-white/90 border border-borderSoft p-5 shadow-soft3d backdrop-blur-xl"
+          >
+            <img
+              src="./assets/brinquedos.png"
+              class="h-40 w-full object-cover rounded-[24px]"
+              alt="Brinquedos temáticos espaciais para pets"
+            />
+
+            <h3 class="mt-3 font-semibold text-base">Kit Brinquedos Galaxy</h3>
+            <p class="text-xs text-mist mt-1">
+              Diversão, estímulo e enriquecimento ambiental para o dia a dia.
+            </p>
+
+            <!-- ÁREA FIXA NO FUNDO DO CARD -->
+            <div class="mt-auto pt-4 space-y-2">
+              <span
+                class="inline-flex h-9 items-center px-4 rounded-full bg-peachsoft font-cute font-semibold text-[13px]"
+              >
+                R$ 89,90
+              </span>
+
+              <button
+                class="w-full h-10 flex items-center justify-center rounded-full border border-neonaqua/40 bg-surfaceSoft hover:bg-white transition text-[13px] font-medium"
+              >
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 4 – DUO BOWL -->
+          <article
+            class="relative flex flex-col h-full rounded-[32px] bg-white/90 border border-borderSoft p-5 shadow-soft3d backdrop-blur-xl"
+          >
+            <img
+              src="./assets/duo.png"
+              class="h-40 w-full object-cover rounded-[24px]"
+              alt="Duo Bowl Holográfico"
+            />
+
+            <h3 class="mt-3 font-semibold text-base">Duo Bowl Holográfico</h3>
+            <p class="text-xs text-mist mt-1">
+              Conjunto antiderrapante, fácil de limpar e lindo na decoração.
+            </p>
+
+            <!-- ÁREA FIXA NO FUNDO DO CARD -->
+            <div class="mt-auto pt-4 space-y-2">
+              <span
+                class="inline-flex h-9 items-center px-4 rounded-full bg-peachsoft font-cute font-semibold text-[13px]"
+              >
+                R$ 119,90
+              </span>
+
+              <button
+                class="w-full h-10 flex items-center justify-center rounded-full border border-neonaqua/40 bg-surfaceSoft hover:bg-white transition text-[13px] font-medium"
+              >
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- DEPOIMENTOS -->
+      <section id="depoimentos" class="space-y-6">
+        <h2 class="text-3xl font-semibold">O que nossos clientes dizem</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article
+            class="rounded-[28px] bg-white/90 border border-borderSoft p-5 shadow-soft3d"
+          >
+            <p class="text-sm text-mist">
+              “A cama é incrivelmente macia e ficou perfeita na sala. Minha pet
+              adotou como cantinho oficial.”
+            </p>
+            <p class="text-xs mt-2 font-semibold">Marina — São Paulo/SP</p>
+          </article>
+
+          <article
+            class="rounded-[28px] bg-white/90 border border-borderSoft p-5 shadow-soft3d"
+          >
+            <p class="text-sm text-mist">
+              “O peitoral é leve, não machuca e os detalhes refletem à noite.
+              Me sinto muito mais seguro nos passeios.”
+            </p>
+            <p class="text-xs mt-2 font-semibold">Rafa — Curitiba/PR</p>
+          </article>
+
+          <article
+            class="rounded-[28px] bg-white/90 border border-borderSoft p-5 shadow-soft3d"
+          >
+            <p class="text-sm text-mist">
+              “Design diferente, acabamento ótimo e entrega rápida. Já virou
+              minha loja preferida para mimar a Mel.”
+            </p>
+            <p class="text-xs mt-2 font-semibold">
+              Diego — Belo Horizonte/MG
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="relative mt-12">
+        <div
+          class="absolute -inset-10 bg-gradient-to-tr from-peachsoft/35 via-violetsmooth/35 to-neonaqua/40 blur-[45px] opacity-60"
+        ></div>
+
+        <div
+          class="relative grid grid-cols-1 lg:grid-cols-2 gap-10 bg-white/90 rounded-[36px] border border-borderSoft shadow-soft3d backdrop-blur-xl p-8"
+        >
+          <div class="space-y-4">
+            <h2 class="text-3xl font-semibold">Fale com a Pet&Style</h2>
+            <p class="text-sm text-mist">
+              Precisa de ajuda para escolher o tamanho, combinar produtos ou
+              tirar dúvidas sobre um pedido? Estamos por aqui para te ajudar.
+            </p>
+            <p class="text-sm">
+              <strong>Email:</strong> contato@petstyle.com.br
+            </p>
+            <p class="text-sm">
+              <strong>WhatsApp:</strong> (11) 99999-0000
+            </p>
+            <p class="text-sm text-mist">
+              Atendimento de segunda a sexta, das 9h às 18h.
+            </p>
+          </div>
+
+          <form class="space-y-3">
+            <input
+              type="text"
+              placeholder="Seu nome"
+              class="w-full rounded-2xl border border-borderSoft px-3 py-2 bg:white bg-white text-sm"
+            />
+            <input
+              type="email"
+              placeholder="Seu e-mail"
+              class="w-full rounded-2xl border border-borderSoft px-3 py-2 bg-white text-sm"
+            />
+            <textarea
+              rows="4"
+              placeholder="Escreva sua mensagem..."
+              class="w-full rounded-2xl border border-borderSoft px-3 py-2 bg-white text-sm"
+            ></textarea>
+
+            <button
+              class="w-full rounded-full bg-gradient-to-r from-neonmagenta via-lilacbeam to-neonaqua px-6 py-3 text-white font-semibold shadow-soft3d hover:scale-[1.01]"
+            >
+              Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="text-xs text-mist pt-10 flex flex-col items-center gap-2">
+        <div
+          class="h-9 w-9 rounded-full bg-gradient-to-tr from-peachsoft via-neonmagenta to-neonaqua p-[2px] shadow-soft3d"
+        >
+          <div class="h-full w-full rounded-full overflow-hidden bg-surfaceSoft">
+            <img
+              src="./assets/doggo-neutral.png"
+              class="h-full w-full object-cover"
+              alt="Logo Pet&Style"
+            />
+          </div>
+        </div>
+
+        © 2025 Pet&Style — Design e conforto para pets.
+      </footer>
+    </div>
+  </body>
+</html>
